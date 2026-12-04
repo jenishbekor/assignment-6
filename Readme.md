@@ -1,5 +1,8 @@
 # Project Title: Hangman Game
 
+![Image desc](images/hangmann.png)
+
+
 ## Prepared By: Name Surname
 
 ### Contents
